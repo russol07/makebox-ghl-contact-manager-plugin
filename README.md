@@ -2,7 +2,7 @@
 
 Find the right people in GoHighLevel, see everything about one of them, and clean up the list without risky mass changes.
 
-You get the full MakeBox connection to GoHighLevel with this plugin, not only contacts. One MakeBox plan covers every MakeBox plugin for GoHighLevel. [See them all](https://makebox.ai/gohighlevel-plugins).
+You get all MakeBox tools for GoHighLevel with this plugin, not only contacts: more than 700 actions across your CRM. One MakeBox plan covers all the tools and every MakeBox plugin for GoHighLevel. [See them all](https://makebox.ai/gohighlevel-plugins).
 
 ## What you can do
 

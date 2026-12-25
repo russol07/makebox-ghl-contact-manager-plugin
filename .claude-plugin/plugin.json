@@ -2,7 +2,7 @@
   "name": "makebox-ghl-contact-manager",
   "displayName": "Contact Manager for GoHighLevel",
   "version": "0.1.0",
-  "description": "Keep your GoHighLevel contacts clean and easy to use from the chat: find people and segments, see one full contact card, spot duplicates and empty fields, add new contacts, and change tags or fields for many people safely. Includes the full MakeBox connection to GoHighLevel, not only contacts: conversations, calendars, deals, workflows, invoices, emails, social posts, AI agents and more. One MakeBox plan covers all MakeBox plugins for GoHighLevel.",
+  "description": "Keep your GoHighLevel contacts clean and easy to use from the chat: find people and segments, see one full contact card, spot duplicates and empty fields, add new contacts, and change tags or fields for many people safely. You get all MakeBox tools for GoHighLevel, not only contacts: more than 700 actions for conversations, calendars, deals, workflows, invoices, emails, social posts, AI agents and more. One MakeBox plan covers all the tools and all MakeBox plugins for GoHighLevel.",
   "author": {
     "name": "MakeBox AI",
     "email": "sales@makebox.ai",
@@ -41,7 +41,16 @@
     "highlevel",
     "leadconnector",
     "gohighlevel mcp",
+    "ghl mcp",
     "gohighlevel ai",
+    "ghl ai",
+    "gohighlevel api",
+    "gohighlevel integration",
+    "gohighlevel automation",
+    "high level crm",
+    "agency crm",
+    "crm assistant",
+    "crm automation",
     "crm",
     "makebox"
   ]
