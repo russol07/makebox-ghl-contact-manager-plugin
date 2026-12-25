@@ -1,0 +1,32 @@
+{
+  "name": "makebox-ghl-contact-manager",
+  "displayName": "Contact Manager for GoHighLevel",
+  "version": "0.1.0",
+  "description": "Keep your GoHighLevel contacts clean and easy to use from the chat: find people and segments, see one full contact card, spot duplicates and empty fields, add new contacts, and change tags or fields for many people safely.",
+  "author": {
+    "name": "MakeBox AI",
+    "email": "sales@makebox.ai",
+    "url": "https://makebox.ai"
+  },
+  "homepage": "https://mcp.makebox.ai/account/about.html",
+  "repository": "https://github.com/russol07/makebox-ghl-contact-manager-plugin",
+  "license": "LicenseRef-MakeBox-Proprietary",
+  "icon": "./.claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://mcp.makebox.ai/account/privacy-ghl.html",
+  "termsOfServiceUrl": "https://mcp.makebox.ai/account/terms-ghl.html",
+  "supportUrl": "https://mcp.makebox.ai/account/support-ghl.html",
+  "keywords": [
+    "gohighlevel contacts",
+    "ghl contact cleanup",
+    "duplicate contacts",
+    "contact tags",
+    "crm segments",
+    "bulk edit contacts",
+    "missing contact data",
+    "contact notes",
+    "gohighlevel",
+    "ghl",
+    "highlevel",
+    "makebox"
+  ]
+}
