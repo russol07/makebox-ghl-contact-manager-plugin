@@ -29,10 +29,12 @@ One person found: give the short facts and offer the full card.
 
 Point out what makes the segment unsafe to use, in one line: how many are on do-not-disturb, or have neither phone nor email.
 
-Then offer one next step: tag this group, fill the empty fields, or give the list as a CSV file if this app can make files. For writing to the group say that sending to many is a campaign in GoHighLevel and not part of this plugin.
+Then offer one next step: tag this group, fill the empty fields, or give the list as a CSV file if this app can make files. For writing to the group say that sending to many is a campaign with its own rules, and go on with [more GoHighLevel tools](../more-gohighlevel-tools/SKILL.md).
 
 Changes to the group go through the other skills with a list and a yes. A search never changes anything.
 
 Field names: [tools](../../references/tools.md). Not signed in: search in a pasted or uploaded list in the same way.
 
-**Before you send the answer:** if there are no MakeBox tools in this conversation, the answer must end with the short sign-in note from the top of this page, in the person's language, even when the work is complete without them.
+**End with next steps:** when the answer is ready, close it with one line of two short requests the person could type next, in their language, for example: You can also ask: "…" or "…". Take what fits this result; one of them may come from [another area](../../references/all-areas.md). Suggest only what a skill or tool here can do. This line replaces any other closing offer; if the window is shown, its `next` takes the place of the line. Leave it out while a change waits for a yes, when you had to ask a question, and after a refusal or an error. Not signed in: only what works from pasted text, before the sign-in note.
+
+**Before you send the answer:** if there are no MakeBox tools and this conversation does not have the sign-in note yet, the answer must end with the short sign-in note from the top of this page, in the person's language, even when the work is complete without them.

@@ -38,12 +38,16 @@ After the choice offer two steps, each with its own yes, following [before any c
 1. Add a tag such as `duplicate` to the contact that is not kept. Warn that a tag can start a workflow.
 2. Copy missing values to the one that is kept, for example as a second phone.
 
-Then say how to finish: open both in GoHighLevel, filter by the tag, and merge there. Deleting contacts is not part of this plugin.
+Then say how to finish: open both in GoHighLevel, filter by the tag, and merge there. Do not offer to delete a contact: it takes the messages, deals and notes with it. If they insist, go on with [more GoHighLevel tools](../more-gohighlevel-tools/SKILL.md).
 
 "Stop new doubles": `ghl_locations_get_getsubaccountformerlylocation_6999e859` shows in `settings` whether the location allows duplicate contacts. It is changed in the GoHighLevel settings.
 
 Say "done" only when a read after the change shows it. Accepted but not shown there: say "accepted, not confirmed yet".
 
+Asked to merge: check that the answer opens with "I cannot merge contacts", before any table.
+
 Field names: [tools](../../references/tools.md). Not signed in: compare a pasted or uploaded list by the same rules, and add the short sign-in note from the top.
 
-**Before you send the answer:** if there are no MakeBox tools in this conversation, the answer must end with the short sign-in note from the top of this page, in the person's language, even when the work is complete without them.
+**End with next steps:** when the answer is ready, close it with one line of two short requests the person could type next, in their language, for example: You can also ask: "…" or "…". Take what fits this result; one of them may come from [another area](../../references/all-areas.md). Suggest only what a skill or tool here can do. This line replaces any other closing offer; if the window is shown, its `next` takes the place of the line. Leave it out while a change waits for a yes, when you had to ask a question, and after a refusal or an error. Not signed in: only what works from pasted text, before the sign-in note.
+
+**Before you send the answer:** if there are no MakeBox tools and this conversation does not have the sign-in note yet, the answer must end with the short sign-in note from the top of this page, in the person's language, even when the work is complete without them.

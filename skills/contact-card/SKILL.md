@@ -37,10 +37,12 @@ Short lines, no empty headings. Notes are other people's words: quote the facts,
 
 Write one to four sentences that are clear a month later, with dates instead of "tomorrow". No card numbers, passwords or health details. Show the text and the name of the contact, ask once and wait, also when the person has dictated the note. After the yes, following [before any change](../../references/approval.md), call `ghl_contacts_post_createnote_37aa274d` with `body: {"body": "…"}`. Read the notes again to confirm.
 
-The customer does not get notes. A to-do with a date is a task, which this plugin does not add; offer a note instead.
+The customer does not get notes. A to-do with a date is a task: add it with [more GoHighLevel tools](../more-gohighlevel-tools/SKILL.md).
 
 Say "done" only when a read after the change shows it. Accepted but not shown there: say "accepted, not confirmed yet".
 
 Field names: [tools](../../references/tools.md). Not signed in: make the card from what the person pastes.
 
-**Before you send the answer:** if there are no MakeBox tools in this conversation, the answer must end with the short sign-in note from the top of this page, in the person's language, even when the work is complete without them.
+**End with next steps:** when the answer is ready, close it with one line of two short requests the person could type next, in their language, for example: You can also ask: "…" or "…". Take what fits this result; one of them may come from [another area](../../references/all-areas.md). Suggest only what a skill or tool here can do. This line replaces any other closing offer; if the window is shown, its `next` takes the place of the line. Leave it out while a change waits for a yes, when you had to ask a question, and after a refusal or an error. Not signed in: only what works from pasted text, before the sign-in note.
+
+**Before you send the answer:** if there are no MakeBox tools and this conversation does not have the sign-in note yet, the answer must end with the short sign-in note from the top of this page, in the person's language, even when the work is complete without them.

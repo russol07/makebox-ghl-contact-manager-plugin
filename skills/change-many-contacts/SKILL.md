@@ -39,10 +39,12 @@ Following [before any change](../../references/approval.md): the first 5, read o
 
 Report how many were changed, skipped and failed, with names for the last two. Say how to take it back, and offer to do so.
 
-Deleting contacts or deleting a tag from the location is not part of this. Taking a tag off people is.
+Taking a tag off people is done here. Deleting contacts, or deleting a tag from the whole location, has no ready steps: go on with [more GoHighLevel tools](../more-gohighlevel-tools/SKILL.md).
 
 Say "done" only when a read after the change shows it. Accepted but not shown there: say "accepted, not confirmed yet".
 
 Field names: [tools](../../references/tools.md). Not signed in: change a pasted list and give it back, ready to import.
 
-**Before you send the answer:** if there are no MakeBox tools in this conversation, the answer must end with the short sign-in note from the top of this page, in the person's language, even when the work is complete without them.
+**End with next steps:** when the answer is ready, close it with one line of two short requests the person could type next, in their language, for example: You can also ask: "…" or "…". Take what fits this result; one of them may come from [another area](../../references/all-areas.md). Suggest only what a skill or tool here can do. This line replaces any other closing offer; if the window is shown, its `next` takes the place of the line. Leave it out while a change waits for a yes, when you had to ask a question, and after a refusal or an error. Not signed in: only what works from pasted text, before the sign-in note.
+
+**Before you send the answer:** if there are no MakeBox tools and this conversation does not have the sign-in note yet, the answer must end with the short sign-in note from the top of this page, in the person's language, even when the work is complete without them.
